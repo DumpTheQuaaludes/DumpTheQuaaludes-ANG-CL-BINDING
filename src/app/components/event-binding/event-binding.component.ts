@@ -19,12 +19,13 @@ export class EventBindingComponent implements OnInit {
   processClickButton1() {
     this.button1ClickedMessage = "button 1 clicked!";
   }
+
   /**
    * TODO: write a method to handle the clicking of button 2 which changes the button2ClickedMessage.
    * The method should be bound to the click event of button 2 via event binding.
    */
   processClickButton2() {
-    this.button2ClickedMessage = "button 2 clicked!";
+    this.button2ClickedMessage = "button 1 clicked!";
   }
 
 
